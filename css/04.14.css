@@ -1,0 +1,72 @@
+.container{
+    width : 800px;
+    height : 600px;
+    vertical-align : middle;
+    margin-left : auto;
+    margin-right : auto;
+    margin-top : 50px;
+    background-color : #a8bfcf;
+    border-radius : 10px;
+    padding : 50px;
+}
+
+.jang-text {
+    color : #2c3e50;
+    font-size : 27px;
+    font-weight : 350;
+    margin-top : 0px;
+}
+
+.table {
+    width : 800px;
+    height : 450px;
+    background-color : white;
+    border-radius : 10px;
+    margin-bottom : 35px;
+    border-collapse: collapse;
+}
+
+.txt {
+    color : grey;
+    font-size : 16px;
+}
+
+.apple {
+    text-align : left;
+    font-size : 15px;
+}
+
+.apple-info {
+    color :rgb(62, 160, 213);
+    text-align : left;
+    font-weight : 400;
+    font-size : 15px;
+}
+
+.text {
+    font-weight : 400;
+}
+
+.button {
+    width : 150px;
+    height : 50px;
+    float : right;
+    border-radius : 5px;
+    background-color : #2c3e50;
+    color : white;
+    font-size : 15px;
+    font-weight : bold;
+}
+
+.href {
+    text-decoration : underline;
+    color : #2c3e50;
+}
+
+th{
+    border-bottom: rgb(223, 223, 223) 2px solid;
+}
+
+.ef {
+    border : 0px;
+}

@@ -1,0 +1,142 @@
+head {
+    margin : 0;
+    padding : 0;
+}
+
+.container{
+    width : 800px;
+    display : inline-block;
+    margin-left : auto;
+    margin-right : auto;
+}
+
+.contact {
+    width : 500px;
+    height : 600px;
+    background-color : white;
+    border-radius : 10px;
+    display : inline-block;
+    margin-left : auto;
+    margin-right : auto;
+    padding : 40px;
+    border : 1px solid;
+    border-color : #cccccc;
+}
+
+.title {
+    color : black;
+    font-size : 40px;
+    font-weight : bold;
+}
+
+.email {
+    width : 500px;
+    height : 100px;
+    margin-top : 35px;
+}
+
+.email_text{
+    font-size : 16px;
+    color : black;
+}
+
+.input_email{
+    width :490px;
+    height : 45px;
+    margin-top : 10px;
+    border : 1px solid #cccccc;
+    border-radius : 5px;
+}
+
+input::placeholder {
+    color: #aaa;
+    padding-left : 13px;
+}
+
+.name {
+    width : 500px;
+    height : 100px;
+}
+
+.Firstname_text{
+    font-size : 16px;
+    color : black;
+    display : inline-block;
+}
+
+.input_Firstname{
+    width : 230px;
+    height : 45px;
+    margin-top : 10px;
+    border : 1px solid #cccccc;
+    border-radius : 5px;
+}
+
+.input_lastname{
+    width : 230px;
+    height : 45px;
+    margin-top : 10px;
+    margin-left : 20px;
+    border : 1px solid #cccccc;
+    border-radius : 5px;
+}
+
+.lastname_text{
+    font-size : 16px;
+    color : black;
+    display : inline-block;
+    margin-left : 185px;
+}
+
+.message{
+    width : 500px;
+    height : 250px;
+}
+
+.message_text{
+    font-size : 16px;
+    color : black;
+    display : inline-block;
+}
+
+.input_message{
+    width : 490px;
+    height : 190px;
+    margin-top : 10px;
+    border : 1px solid #cccccc;
+    border-radius : 5px;
+}
+
+.checkbox_all{
+    width : 200px;
+    height : 100px;
+    float : left;
+}
+
+.checkbox {
+    width : 15px;
+    height : 15px;
+    margin-top : 25px;
+    float : left;
+}
+
+.checkbox_text{
+    font-size : 16px;
+    color : black;
+    display : inline-block;
+    margin-top : 25px;
+    margin-left : 10px;
+}
+
+.send {
+    width : 160px;
+    height : 50px;
+    border-radius : 5px;
+    border : 0px;
+    float : right ;
+    margin-top : 7px;
+    background-color :#ffb041;
+    color : white;
+    font-size : 20px;
+    font-weight : bold;
+}

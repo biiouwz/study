@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>06.02 html</title>
+    <link href="../css/06.02.css" rel="stylesheet">
+</head>
+
+<body>
+    <div id = "1" class="alert-box alert-warning">
+        <strong>알림!</strong> 아래 내용을 확인해주세요.
+        <button onclick="팝업없애기('1')" class="close-btn">x</button>
+    </div>
+    <div id = "2" class="alert-box alert-info">
+        <strong>알림!</strong> 아래 내용을 확인해주세요.
+        <button onclick="팝업없애기('2');" class="close-btn">x</button>
+    </div>
+    <div id = "3" class="alert-box alert-secondary">
+        <strong>알림!</strong> 아래 내용을 확인해주세요.
+        <button onclick="팝업없애기('3')" class="close-btn">x</button>
+    </div>
+    <button onclick="팝업뜨기()" class="show-btn">다시 띄우기</button>
+</body>
+
+</html>
+
+<script>
+    function 팝업없애기(id){
+        document.getElementById(id).style.display = 'none';
+    }
+    function 팝업뜨기(){
+        document.getElementById('1').style.display = 'block';
+        document.getElementById('2').style.display = 'block';
+        document.getElementById('3').style.display = 'block';
+    }
+</script>
